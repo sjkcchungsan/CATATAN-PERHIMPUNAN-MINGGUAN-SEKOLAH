@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173b65">
+  <meta name="description" content="Pusat akses laporan perhimpunan dan dokumentasi SJK(C) Chung San, Sebauh.">
+  <title>CATATAN PERHIMPUNAN MINGGUAN SEKOLAH</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="school-mark"><img src="./icons/logo-sekolah.png" alt="Logo SJK(C) Chung San Sebauh"></div>
+      <div class="school-name">
+        <span>SJK(C) CHUNG SAN</span>
+        <small>SEBAUH · SARAWAK</small>
+      </div>
+      <button id="installBtn" class="install-btn" type="button" hidden>
+        <span aria-hidden="true">＋</span> Pasang
+      </button>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">LAPORAN & DOKUMENTASI PERHIMPUNAN</div>
+      <h1>CATATAN<br>PERHIMPUNAN<br><span>MINGGUAN SEKOLAH</span></h1>
+      <p>Satu tempat untuk mengisi laporan perhimpunan dan mengakses dokumentasi sekolah.</p>
+      <div class="hero-line"><span></span><small>MUDAH · PANTAS · TERATUR</small></div>
+    </section>
+
+    <section class="actions" aria-label="Menu utama">
+      <a class="action-card report" href="https://tinyurl.com/yxv57apu" target="_blank" rel="noopener noreferrer">
+        <div class="card-top">
+          <span class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8M8 9h1"/></svg>
+          </span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="card-copy">
+          <span class="card-kicker">01 · PENGISIAN</span>
+          <h2>ISI LAPORAN</h2>
+          <p>Isi maklumat perhimpunan, rekod ucapan, muat naik gambar dan hasilkan PDF.</p>
+          <span class="card-link">Buka sistem laporan <b>→</b></span>
+        </div>
+      </a>
+
+      <a class="action-card drive" href="https://drive.google.com/drive/folders/1XVerLqXz-_ZThYx_HrbWJ3bedVL7tt0s" target="_blank" rel="noopener noreferrer">
+        <div class="card-top">
+          <span class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H10l2 2h6.5A2.5 2.5 0 0 1 21 9.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="M3 10h18"/></svg>
+          </span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </div>
+        <div class="card-copy">
+          <span class="card-kicker">02 · PENYIMPANAN</span>
+          <h2>DOKUMENTASI</h2>
+          <p>Lihat dan urus fail laporan serta gambar yang disimpan dalam Google Drive.</p>
+          <span class="card-link">Buka folder Drive <b>→</b></span>
+        </div>
+      </a>
+    </section>
+
+    <aside class="note">
+      <span class="note-icon" aria-hidden="true">i</span>
+      <p><strong>Makluman:</strong> Gunakan akaun Google sekolah yang mempunyai kebenaran akses untuk membuka folder dokumentasi.</p>
+    </aside>
+
+    <footer>
+      <span>SJK(C) CHUNG SAN, SEBAUH</span>
+      <span>CATATAN PERHIMPUNAN SEKOLAH</span>
+    </footer>
+  </main>
+
+  <div id="installHelp" class="install-help" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+    <div class="help-panel">
+      <button class="close-help" id="closeHelp" type="button" aria-label="Tutup">×</button>
+      <div class="help-icon">＋</div>
+      <h2 id="helpTitle">Pasang pada telefon</h2>
+      <p id="helpText">Untuk menambah aplikasi ini ke skrin utama, buka menu pelayar dan pilih “Add to Home Screen” atau “Install app”.</p>
+      <button id="okHelp" class="ok-btn" type="button">Faham</button>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

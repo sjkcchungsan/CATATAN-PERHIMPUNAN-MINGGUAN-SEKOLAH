@@ -1,4 +1,4 @@
-const CACHE_NAME = "catatan-perhimpunan-v4";
+const CACHE_NAME = "catatan-perhimpunan-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -6,8 +6,7 @@ const APP_SHELL = [
   "./app.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/logo-sekolah.png"
+  "./icons/icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
